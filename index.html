@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel The Forge</title>
+    <style>
+        body {
+            background-color: #111;
+            font-family: Arial, sans-serif;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .menu {
+            background-color: #222;
+            padding: 20px;
+            border-radius: 10px;
+            width: 300px;
+            box-shadow: 0 0 20px #00ffcc;
+        }
+
+        .menu h2 {
+            text-align: center;
+        }
+
+        .option {
+            margin: 15px 0;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #00ffcc;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #00ccaa;
+        }
+    </style>
+</head>
+<body>
+
+<div class="menu">
+    <h2>Menu The Forge</h2>
+
+    <div class="option">
+        <input type="checkbox" id="autoForge">
+        <label for="autoForge">Forja Automática</label>
+    </div>
+
+    <div class="option">
+        <input type="checkbox" id="autoFarm">
+        <label for="autoFarm">Farmar Dinheiro</label>
+    </div>
+
+    <button onclick="ativar()">Ativar</button>
+</div>
+
+<script>
+function ativar() {
+    let forge = document.getElementById("autoForge").checked;
+    let farm = document.getElementById("autoFarm").checked;
+
+    if (forge) {
+        console.log("Forja Automática ativada!");
+        alert("Forja Automática ativada!");
+    }
+
+    if (farm) {
+        console.log("Farm de Dinheiro ativado!");
+        alert("Farm de Dinheiro ativado!");
+    }
+
+    if (!forge && !farm) {
+        alert("Nenhuma opção selecionada.");
+    }
+}
+</script>
+
+</body>
+</html>
